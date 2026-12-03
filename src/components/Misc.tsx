@@ -7,10 +7,10 @@ const Misc = () => {
 
       <div className="pixel-card mt-6">
         <p className="leading-relaxed text-foreground/85">
-          During my undergraduate years at Yuanpei College, I was a member of{" "}
+          During my undergraduate years at Yuanpei College, I was a founding member of{" "}
           <strong className="text-primary-ink">Yuanpei Profile</strong> ({" "}
           <Link href="https://yppf.yuanpei.pku.edu.cn/">Website</Link> |{" "}
-          <Link href="https://github.com/Yuanpei-Intelligence/YPPF">Github</Link> |{" "}
+          <Link href="https://github.com/Yuanpei-Intelligence/YPPF">GitHub</Link> |{" "}
           <Link href="https://mp.weixin.qq.com/s/CIwcsfu4i1YbVrT8MVNv6A">WeChat Official Account</Link> ), a
           student-run organization dedicated to building an intelligent campus service for our college.
           We developed systems to support student affairs like room booking, interest group
