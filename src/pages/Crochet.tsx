@@ -272,6 +272,21 @@ const projects: CrochetProject[] = [
     // ),
   },
   {
+    src: "/files/crochets/202609_hedwig.webp",
+    alt: "Hedwig, the owl from Harry Potter",
+    caption: [
+      "Hedwig, the owl from ",
+      link("Harry Potter", "https://en.wikipedia.org/wiki/Harry_Potter"),
+      " (Body: ",
+      source("https://www.xiaohongshu.com/user/profile/5a22b3614eacab63a2769db9"),
+      ", Hat: ",
+      source("http://craftyiscool.blogspot.com/2013/01/free-pattern-harry-potter-sorting-hat.html"),
+      ", Cloth: ",
+      source("https://www.xiaohongshu.com/user/profile/5ab2694511be1049bc22a82f"),
+      ")",
+    ],
+  },
+  {
     src: "/files/crochets/202609_ginkgo_leaf.webp",
     alt: "Ginkgo leaf",
     caption: [
